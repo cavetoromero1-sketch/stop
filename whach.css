@@ -1,0 +1,62 @@
+body
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center; /* Horizontal center */
+    align-items: center;     /* Vertical center */
+    height: 100vh;           /* Full viewport height */
+    background-color: #ffffff;
+}
+
+
+}
+.login-container {
+    background: rgb(255, 255, 255);
+    padding: 30px;
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgb(17, 1, 1);
+    text-align: center;
+}
+
+.login-container h2 {
+    margin-bottom: 20px;
+}
+
+.login-container input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.toggle-password{
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.login-container button {
+    width: 100%;
+    padding: 10px;
+    background: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.login-container button:hover {
+    background: #2f11b6;
+}
+
+body {
+  background-image: url(https://static.chrono24.com/cdn-cgi/image/f=auto,metadata=none,fit=cover,q=65,w=1190,h=595,dpr=2.0/magazine/wp-content/uploads/2021/09/Patek-Philippe-Top-10-Brands-Magazin-2-1.jpg); /* Ruta de la imagen */
+  background-size: cover ;             /* Ajusta la imagen para cubrir toda la pantalla */
+  background-repeat: no-repeat;       /* Evita que se repita */
+  background-position: center;  
